@@ -32,7 +32,7 @@ sherpa-onnx==1.13.2
 torchcodec==0.10.0
 
 # UI & interaction
-gradio==5.29.0
+gradio==6.15.1
 dashscope
 loguru
 s3tokenizer
