@@ -71,7 +71,7 @@ omegaconf
 hydra-core
 easydict
 pydantic==2.10.6
-mcp==1.10.1
+mcp==1.27.2
 
 # Math & modeling
 torchdiffeq>=0.2.5
